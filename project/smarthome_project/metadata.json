@@ -1,0 +1,6 @@
+{
+  "name": "SmartHome",
+  "description": "Industrial IoT Smart Home control & monitoring ecosystem (Android Persian RTL app, Python FastAPI/SQLite/MQTT laptop server, and ESP32 compatibility layer).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

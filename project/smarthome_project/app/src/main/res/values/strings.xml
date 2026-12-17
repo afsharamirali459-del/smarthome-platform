@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">SmartHome</string>
+    <string name="app_subtitle">سامانه کنترل و پایش صنعتی خانه هوشمند</string>
+
+    <!-- Navigation destinations -->
+    <string name="nav_dashboard">داشبورد اصلی</string>
+    <string name="nav_sensors">پایش سنسورها</string>
+    <string name="nav_devices">کنترل تجهیزات</string>
+    <string name="nav_bluetooth">اتصال بلوتوث</string>
+    <string name="nav_server">اتصال سرور</string>
+    <string name="nav_users">مدیریت کاربران</string>
+    <string name="nav_alarms">تاریخچه هشدارها</string>
+    <string name="nav_settings">تنظیمات برنامه</string>
+    <string name="nav_system_info">اطلاعات سیستم</string>
+
+    <!-- Auth & Login -->
+    <string name="login_title">ورود به سامانه SmartHome</string>
+    <string name="login_subtitle">احراز هویت امن از طریق سرور مرکزی لپ‌تاپ</string>
+    <string name="label_username">نام کاربری</string>
+    <string name="label_password">رمز عبور</string>
+    <string name="action_login">ورود به سیستم</string>
+    <string name="action_logout">خروج از حساب</string>
+    <string name="change_password_required_title">تغییر اجباری رمز عبور اولیه</string>
+    <string name="change_password_required_desc">برای امنیت سامانه، پیش از ادامه کار باید رمز عبور اولیه مدیر سیستم را تغییر دهید.</string>
+    <string name="label_current_password">رمز عبور فعلی</string>
+    <string name="label_new_password">رمز عبور جدید (حداقل ۸ کاراکتر)</string>
+    <string name="label_confirm_password">تکرار رمز عبور جدید</string>
+    <string name="action_update_password">ثبت رمز عبور جدید</string>
+
+    <!-- Modes & Status -->
+    <string name="mode_local_lan">شبکه محلی (LAN)</string>
+    <string name="mode_remote_tailscale">دسترسی از راه دور (Tailscale)</string>
+    <string name="mode_bluetooth_direct">بلوتوث مستقیم ESP32</string>
+    <string name="mode_simulation">حالت شبیه‌سازی (تست بدون سخت‌افزار)</string>
+    <string name="simulation_banner_warning">حالت شبیه‌سازی فعال است — داده‌های نمایش داده‌شده آزمایشی هستند و از داده‌های واقعی جدا شده‌اند</string>
+    <string name="status_online">آنلاین</string>
+    <string name="status_offline">آفلاین</string>
+    <string name="status_connected">متصل</string>
+    <string name="status_disconnected">قطع</string>
+    <string name="status_stale">داده منقضی / قطع ارتباط</string>
+    <string name="status_waiting_firmware">در انتظار بررسی کد ESP32</string>
+
+    <!-- 3D Placeholder -->
+    <string name="placeholder_3d_title">3D SMART HOME – COMING SOON</string>
+    <string name="placeholder_3d_desc">فضای ماژولار رزروشده برای نمایش سه‌بعدی تعاملی ساختمان دوطبقه پس از افزودن مدل واقعی</string>
+
+    <!-- Sensors -->
+    <string name="sensor_mq9_name">سنسور گاز MQ-9</string>
+    <string name="sensor_flame_name">سنسور شعله / نور</string>
+    <string name="sensor_w1209_name">ترموستات W1209</string>
+    <string name="sensor_normal">وضعیت عادی</string>
+    <string name="sensor_gas_danger">خطر نشت گاز!</string>
+    <string name="sensor_flame_detected">شعله شناسایی شد!</string>
+    <string name="sensor_no_flame">بدون شعله</string>
+    <string name="sensor_monitoring_active">پایش فعال</string>
+    <string name="sensor_monitoring_inactive">پایش غیرفعال</string>
+    <string name="sensor_temp_unavailable">توسط ESP32 گزارش نشده</string>
+
+    <!-- Devices -->
+    <string name="device_main_light">روشنایی اصلی خانه</string>
+    <string name="device_yard_lights">روشنایی حیاط (۴ LED)</string>
+    <string name="device_ceiling_lights">روشنایی سقف (۴ LED)</string>
+    <string name="device_main_door">درب اصلی (سروو SG90)</string>
+    <string name="device_roller_shutter">موتور کرکره برقی</string>
+    <string name="device_water_pump">موتور پمپ آب</string>
+    <string name="device_lcd_display">نمایشگر LCD</string>
+
+    <!-- Device Actions -->
+    <string name="cmd_on">روشن</string>
+    <string name="cmd_off">خاموش</string>
+    <string name="cmd_open">باز کردن</string>
+    <string name="cmd_close">بستن</string>
+    <string name="cmd_stop">توقف</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_alarms_name">هشدارهای ایمنی SmartHome</string>
+    <string name="notification_channel_alarms_desc">اعلان فوری خطر نشت گاز MQ-9 و شناسایی شعله</string>
+</resources>
